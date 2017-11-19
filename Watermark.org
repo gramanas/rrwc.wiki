@@ -1,0 +1,10 @@
+* Watermark type
+
+The recommended watermark type is ~png~.
+
+* Process
+In order for OpenCV to embed a watermark in an image, they both have to
+be the same size.
+
+The watermark should be a square picture =a*a= where =a= is the largest dimension
+in the expected output image.
