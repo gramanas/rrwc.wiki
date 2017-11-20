@@ -1,10 +1,16 @@
 * Watermark type
-
 The recommended watermark type is ~png~.
+
+* Options
+The watermark opacity can be changed from the opacity slider in the 
+watermark section.
 
 * Process
 In order for OpenCV to embed a watermark in an image, they both have to
 be the same size.
 
-The watermark should be a square picture =a*a= where =a= is the largest dimension
+The watermark should be a square with side =a= where =a= is the largest dimension
 in the expected output image.
+
+For example for an output size =100x150= the watermark must be =150x150=
+in order to be able to handle both vertical and orizontal images. 

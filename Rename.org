@@ -1,0 +1,33 @@
+* Rename keywords
+** =[N]=
+This will be replaced by the image name in the input folder.
+*** Example:
+=[N]_watermarked=
+#+BEGIN_SRC
+01_image -> 01_image_watermarked
+02_image -> 02_image_watermarked
+.           .
+.           .
+99_image -> 99_image_watermarked
+#+END_SRC
+** =[C]=
+This will be replaced by the counter witch is controled by the three
+spinner boxes in the rename section.
+*** Options
+Start: where the counter starts to count
+Step: how much the counter will increase in each iteration
+Digits: min number of digits the counter will produce in each iteration
+
+=Tip: use negative step and a high starting value to count to the oposite way=
+*** Example:
+=[C]_image=
+=Start: 0=
+=Step: 2=
+=Digits: 4=
+#+BEGIN_SRC
+01_image -> 0000_image
+02_image -> 0002_image
+.           .
+.           .
+99_image -> 0196_image
+#+END_SRC
