@@ -1,0 +1,59 @@
+#+PROPERTY: header-args :exports code
+
+* Profiles
+
+DISCLAIMER: cli version is not yet implemented. The cli parts of this wiki 
+are notes to my future self when the time for cli support comes uppon us.
+
+A profile is a predefined set of outputs.
+Rrwc supports saving and loading profiles.
+
+Profiles are saved in cleartext. This is usefull when you use
+the ~cli~ version since you can edit the profile with your favorite
+editor, and run it, all through the terminal. Scroll down to see more about
+manual editing of profiles.
+
+** Save
+
+In order to save a profile, add the outputs,
+configure them and them go to ~Settings > Save Profile...~
+
+Select a filename. Don't forget the ~.rrwcp~ file extention.
+
+** Load
+
+After saving a profile you can load it by
+going to ~Settings > Load Profile...~
+
+Select your desired ~.rrwcp~ file to load it.
+
+* Manual editing
+
+You can mannually edit the ~.rrwcp~ files or even create them
+from sratch, if you follow the rules:
+
+- Lines begining with ~#~ are ignored
+- ~#~ must only appear at the beggining of the line
+- the variable is followed by ~=~ and then the value
+  + spaces before and after ~=~ are striped;
+- Syntax is as follows:
+  + boolean: true or false
+  + strings: inside quotes 
+  + numbers:only integes
+- each line has only one variable
+- each outputs is enclosed inside an ~Output block~:
+  #+BEGIN_SRC 
+  Output {
+  rename=true
+  renameText="blabla"
+  counterStart=1
+  ...
+  ...
+  }
+  #+END_SRC
+- each ~}~ that closes the output block must be on it's own line
+
+** Generate Profile file
+   To assist with the profile managment in cli mode
+   a flag will be avaliable that generates and empty profile
+   file for the user to edit.
