@@ -1,10 +1,6 @@
 #+PROPERTY: header-args :exports code
 
 * Profiles
-
-DISCLAIMER: cli version is not yet implemented. The cli parts of this wiki 
-are notes to my future self when the time for cli support comes uppon us.
-
 A profile is a predefined set of outputs.
 Rrwc supports saving and loading profiles.
 
@@ -54,6 +50,7 @@ from sratch, if you follow the rules:
 - each ~}~ that closes the output block must be on it's own line
 
 ** Generate Profile file
+*TODO*
    To assist with the profile managment in cli mode
    a flag will be avaliable that generates and empty profile
    file for the user to edit.
