@@ -1,0 +1,29 @@
+#+PROPERTY: header-args :exports code
+
+* Command Line Interface
+
+Rrwc supports starting via command line options.
+
+** =-i, --input=
+The path to the input folder.
+
+** =-p, --profile=
+The path to the profile file.
+
+** =-sf, --sort-filename=
+By default rrwc sorts pictures by exif date.
+If you would like sorting by filename instead use this flag.
+
+** =-t, --threads=
+By default rrwc detects the maximun supported threads in your CPU
+and uses that. If you want another value you can specify it as an
+integer following this flag.
+
+* No X
+
+Rrwc can be used from the terminal
+without the need for an X server.
+
+** =-nw, --headless=
+Run rrwc without GUI.
+(Be sure to set input and profile, with the above flags as well)

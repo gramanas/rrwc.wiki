@@ -1,5 +1,5 @@
 * Watermark type
-The recommended watermark type is ~png~.
+The supported watermark type is ~png~.
 
 * Options
 The watermark opacity can be changed from the opacity slider in the 
