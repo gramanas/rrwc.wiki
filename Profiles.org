@@ -1,6 +1,5 @@
 #+PROPERTY: header-args :exports code
 
-* Profiles
 A profile is a predefined set of outputs.
 Rrwc supports saving and loading profiles.
 
